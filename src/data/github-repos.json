@@ -599,7 +599,7 @@
     "has_wiki": true,
     "has_pages": true,
     "has_discussions": false,
-    "forks_count": 3,
+    "forks_count": 2,
     "mirror_url": null,
     "archived": false,
     "disabled": false,
@@ -612,7 +612,7 @@
     "pull_request_creation_policy": "all",
     "topics": [],
     "visibility": "public",
-    "forks": 3,
+    "forks": 2,
     "open_issues": 1,
     "watchers": 2,
     "default_branch": "main"
